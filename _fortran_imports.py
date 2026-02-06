@@ -1,3 +1,4 @@
+"""Type checking only. Explicit imports from stub files to help type checkers."""
 import typing
 if typing.TYPE_CHECKING:
     from .warpC import (
