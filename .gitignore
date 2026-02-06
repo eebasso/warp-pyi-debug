@@ -1,0 +1,5 @@
+# Ignore IDE files
+.vscode
+
+# Ignore files tracked in Warp repo
+_forthon_typeshed.pyi
