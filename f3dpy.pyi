@@ -2212,7 +2212,7 @@ class _Forthon_f3d(_ForthonObject):
     laddconductor: int
     """
     When true, the python function
-    calladdconductor is called at the beginning of the 
+    calladdconductor is called at the beginning of the
     field solve.
     """
     lprecalccoeffs: int

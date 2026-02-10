@@ -77,15 +77,15 @@ def scale_em3d_bnd_fields(*args):
     ...
 def init_splitfield(*args):
     """
-    init_splitfield(sf:EM3D_SPLITYEEFIELDtype, 
-                    nx:integer,ny:integer,nz:integer, 
-                    nxguard:integer,nyguard:integer,nzguard:integer, 
+    init_splitfield(sf:EM3D_SPLITYEEFIELDtype,
+                    nx:integer,ny:integer,nz:integer,
+                    nxguard:integer,nyguard:integer,nzguard:integer,
                     dt:real,dx:real,dy:real,dz:real,
                     xmin:real,ymin:real,zmin:real,clight:real,
-                    lsx:integer,lsy:integer,lsz:integer, 
-                    nnx:integer, smaxx:real, sdeltax:real, 
-                    nny:integer, smaxy:real, sdeltay:real, 
-                    nnz:integer, smaxz:real, sdeltaz:real, 
+                    lsx:integer,lsy:integer,lsz:integer,
+                    nnx:integer, smaxx:real, sdeltax:real,
+                    nny:integer, smaxy:real, sdeltay:real,
+                    nnz:integer, smaxz:real, sdeltaz:real,
                     l_2dxz:logical, l_1dz:logical, l_2drz:logical,
                     norderx:integer,nordery:integer,norderz:integer,
                     xcoefs(norderx/2):real,ycoefs(nordery/2):real,zcoefs(norderz/2):real,

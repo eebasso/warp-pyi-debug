@@ -686,13 +686,13 @@ def emitfrac(*args):
     """
     emitfrac(xp(np):real,uxp(np):real,uzp(np):real,np:integer,xbar:real,xpbar:real,
              xsqbar:real,xxpbar:real,xpsqbar:real,
-             fracbin(0:npts):real,emitbin(0:npts):real,npts:integer,emitbinmax:real, 
+             fracbin(0:npts):real,emitbin(0:npts):real,npts:integer,emitbinmax:real,
              tx(np):real,txp(np):real,emitp(np):real,
              rwork(0:npts):real,iwork:integer)
     Calculates the emittance versus the fraction of the
-    beam (live particles) particles in phase space 
-    enclosed by nested emittance ellipses with the rms 
-    equivalent beam. Also returns single particle 
+    beam (live particles) particles in phase space
+    enclosed by nested emittance ellipses with the rms
+    equivalent beam. Also returns single particle
     emittances.
     """
     ...
@@ -701,8 +701,8 @@ def prin(*args):
     prin(xp(np):real,uxp(np):real,uzp(np):real,np:integer,xsqbar:real,xpsqbar:real,
          xxpbar:real,xbar:real,xpbar:real,tx(np):real,txp(np):real,
          txsqbar:real,txpsqbar:real,txxpbar:real)
-    Tranforms a phase ellipse which has non-zero <xx'>, 
-    <x> and <x'> and translates and rotates it to 
+    Tranforms a phase ellipse which has non-zero <xx'>,
+    <x> and <x'> and translates and rotates it to
     zero these moments in a mixed unit coordinate system.
     """
     ...
@@ -799,7 +799,7 @@ def setuppgroup(*args):
 def alotpart(*args):
     """
     alotpart(pgroup:ParticleGroup)
-    Allocate space for particles and setup 
+    Allocate space for particles and setup
     associated data
     """
     ...
@@ -1043,7 +1043,7 @@ def dvdfit(*args):
     dvdfit(x:real,y:real,ndata:integer,ndatap:integer,a:real,
            basis:real,ma:integer,map:integer,u:real,w:real,v:real,tmp:real,
            tol:real,chisq:real)
-    matrix linear least squares fit using an input singular value 
+    matrix linear least squares fit using an input singular value
     decomposition of a basis matrix (in util.m)
     """
     ...
@@ -1058,7 +1058,7 @@ def dvbksb(*args):
     """
     dvbksb(u:real,w:real,v:real,m:integer,n:integer,mp:integer,np:integer,
            b:real,x:real,tmp:real)
-    singular value back-substitution routine for solution of matrix 
+    singular value back-substitution routine for solution of matrix
     problems (in util.m)
     """
     ...
@@ -1205,7 +1205,7 @@ def setregulartgrid(*args):
                     lcorrel:logical,
                     lcrosscorrel:logical)
     Set slices regularly in z in a box delimited by (xmin,xmax,ymin,ymax,zmin,zmax).
-    nzloc refers to the number of nodes of a lookup table for fast 
+    nzloc refers to the number of nodes of a lookup table for fast
     localization of temperature slices. In general, set nzloc=w3d.nz.
     """
     ...
@@ -1214,12 +1214,12 @@ def impact_ion(*args):
     impact_ion(is1:integer,is2:integer,nbp:real,w:real,
                shiftx:real,shifty:real,shiftz:real,
                deltax:real,deltay:real,deltaz:real,condid:integer)
-    create particles of species is2 from impact of particles if species is1 
+    create particles of species is2 from impact of particles if species is1
     nbp particles are created for each incident particle
     w: energy emitted particles (all in -Vz)
     We have
-    xpemit = xpabsorb + shiftx + (wranf()-0.5)*deltax 
-    ypemit = ypabsorb + shifty + (wranf()-0.5)*deltay 
+    xpemit = xpabsorb + shiftx + (wranf()-0.5)*deltax
+    ypemit = ypabsorb + shifty + (wranf()-0.5)*deltay
     zpemit = zpabsorb + shiftz + (wranf()-0.5)*deltaz
     """
     ...
@@ -1908,29 +1908,29 @@ class _Forthon_top(_ForthonObject):
     """Length for tune calc (lattice per.)"""
     dedr: float
     """
-    Uniform focusing 
+    Uniform focusing
     radial Electric field gradient
     """
     dexdx: float
     """
-    Uniform focusing X-Electric field 
+    Uniform focusing X-Electric field
     gradient (dE_x/dx)
     """
     deydy: float
     """
-    Unifrom focusing Y-Electric field 
+    Unifrom focusing Y-Electric field
     gradient (dE_y/dy)
     """
     dbdr: float
     """Uniform focusing B-field gradient"""
     dbxdy: float
     """
-    Uniform focusing X-Magnetic field 
+    Uniform focusing X-Magnetic field
     gradient (-dB_x/dy)
     """
     dbydx: float
     """
-    Unifrom focusing Y-Magnetic field 
+    Unifrom focusing Y-Magnetic field
     gradient (dB_y/dx)
     """
     ekin: float
@@ -1954,7 +1954,7 @@ class _Forthon_top(_ForthonObject):
     """Normalized perp emittance of beam"""
     emitnx: float
     """
-    Normalized X-emittance of beam 
+    Normalized X-emittance of beam
     auto-set to emitn, if zero
     """
     emitny: float
@@ -2449,17 +2449,17 @@ class _Forthon_top(_ForthonObject):
     """Specifies whether or not there are sticky walls in x and y"""
     pbound0: int
     """
-    boundary condition for particles at iz = 0 (absorb/dirichlet: absorption, 
+    boundary condition for particles at iz = 0 (absorb/dirichlet: absorption,
     reflect/neumann: reflection, periodic: periodicity)
     """
     pboundnz: int
     """
-    boundary condition for particles at iz = nz (absorb/dirichlet: absorption, 
+    boundary condition for particles at iz = nz (absorb/dirichlet: absorption,
     reflect/neumann: reflection, periodic: periodicity)
     """
     pboundxy: int
     """
-    boundary condition for particles at x and y (absorb/dirichlet: absorption, 
+    boundary condition for particles at x and y (absorb/dirichlet: absorption,
     reflect/neumann: reflection, periodic: periodicity)
     """
     ibpush: int
@@ -2472,7 +2472,7 @@ class _Forthon_top(_ForthonObject):
     special cases. For example, set to -1 to turn off all field solvers.
     In 3-D, set to 7 to switch to the built in multigrid solver. When setting
     w3d.solvergeom to be RZ, XZ, or Zgeom, it is autoset. When using
-    registersolver it is autoset. When using RealBoundaries, it is autoset. 
+    registersolver it is autoset. When using RealBoundaries, it is autoset.
     -1: none
     0: sine-sine-periodic FFT (the default),
     1: 8-fold symmetric capacity matrix in kz space,
@@ -8306,7 +8306,7 @@ class _Forthon_top(_ForthonObject):
     @xmaxz.setter
     def xmaxz(self, value: _ArrayLikeFloat_co) -> None: # type: ignore
         """
-        z-dependent locations used 
+        z-dependent locations used
         to remove particles outside a rectangular region.
         """
         ...
@@ -8333,7 +8333,7 @@ class _Forthon_top(_ForthonObject):
     @yminz.setter
     def yminz(self, value: _ArrayLikeFloat_co) -> None: # type: ignore
         """
-        z-dependent locations used 
+        z-dependent locations used
         to remove particles outside a rectangular region.
         """
         ...

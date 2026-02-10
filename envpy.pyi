@@ -63,7 +63,7 @@ def RK4HillSolve(*args):
     """
     RK4HillSolve(karray(2*numsteps+1):real,si:real,sf:real,xi:real,xpi:real,
                  numsteps:integer,xxparray(numsteps+1,2):real)
-    Solves Hill's Equation on interval [si,sf] subject to initial 
+    Solves Hill's Equation on interval [si,sf] subject to initial
     conditions xi and xpi via the RK4 method
     """
     ...
@@ -82,14 +82,14 @@ def kappay(*args):
 def kappaxvec(*args):
     """
     kappaxvec(zarray(n):real,karray(n):real,n:integer)
-    Calculates kappax at each point in zarray and stores those values 
+    Calculates kappax at each point in zarray and stores those values
     in karray
     """
     ...
 def kappayvec(*args):
     """
     kappayvec(zarray(n):real,karray(n):real,n:integer)
-    Calculates kappay at each point in zarray and stores those values 
+    Calculates kappay at each point in zarray and stores those values
     in karray
     """
     ...
@@ -175,7 +175,7 @@ class _Forthon_env(_ForthonObject):
     """CPU time for envelope calculation"""
     llarmorframe: int
     """
-    Determines whether envelope radii, angles, 
+    Determines whether envelope radii, angles,
     and phase advances are in Larmor frame
     """
     iesemltq: int

@@ -36,7 +36,7 @@ def vpoisrz(*args):
     vpoisrz(iwhich, a:real, ak:real, kzsq:real,schrg:real, eta:real,
               phikold:real, taurc:real,
              attz:real, filt:real, dt:real, vbeam:real,
-             lr:real, lz:real, nr, nz, rfsmat:real, 
+             lr:real, lz:real, nr, nz, rfsmat:real,
              scrtch:real, scrtch2:real, ibc)
     The RZ Poisson solver
     """
@@ -65,9 +65,9 @@ def advect(*args):
 def multigridrzf(*args):
     """
     multigridrzf(iwhich:integer,phi:real,rho:real,nx:integer,nz:integer)
-    Multigrid Poisson solver (using 'full-multigrid' method, i.e. the 
-    solution is calculatedd at each level using a multigrid procedure 
-    and used as an approximated solution to start the calculation at 
+    Multigrid Poisson solver (using 'full-multigrid' method, i.e. the
+    solution is calculatedd at each level using a multigrid procedure
+    and used as an approximated solution to start the calculation at
     the next level)
     """
     ...
@@ -325,7 +325,7 @@ def set_basegrid_phi():
     ...
 def setbnd_subgrid_to_inj_d():
     """
-    set indices for force gathering (locpart) to coarser grid 
+    set indices for force gathering (locpart) to coarser grid
     when grid point more than inj_d*grid%dz away from emitting surface
     """
     ...
@@ -860,17 +860,17 @@ class _Forthon_frz(_ForthonObject):
     """average accuracy of multigrid solver"""
     mgridrz_ncmax: int
     """
-    maximum number of full multigrid 
+    maximum number of full multigrid
     cycles
     """
     mgridrz_npre: int
     """
-    number of relaxations steps before 
+    number of relaxations steps before
     coarsening, in multigrid solver
     """
     mgridrz_npost: int
     """
-    number of relaxations steps after 
+    number of relaxations steps after
     coarsening, in multigrid solver
     """
     mgridrz_ncycles: int
