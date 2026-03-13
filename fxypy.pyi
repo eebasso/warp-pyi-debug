@@ -21,7 +21,7 @@ from numpy._typing import (
     _ArrayLikeStr_co,
     _ArrayLikeBytes_co,
 )
-from ._forthon_typeshed import _ForthonObject
+from ._forthon_typing import ForthonObject
 
 fxy: _Forthon_fxy
 """XY fieldsolver package and test driver."""
@@ -40,7 +40,7 @@ def capmatxyf(*args):
 class fxyerror(Exception): ...
 
 @type_check_only
-class _Forthon_fxy(_ForthonObject):
+class _Forthon_fxy(ForthonObject):
     """
     Forthon type of the singleton object `fxy`.
     This class is for type checking only.

@@ -25,7 +25,7 @@ from numpy._typing import (
     _ArrayLikeStr_co,
     _ArrayLikeBytes_co,
 )
-from ._forthon_typeshed import _ForthonObject
+from ._forthon_typing import ForthonObject
 
 top: _Forthon_top
 """
@@ -1242,7 +1242,7 @@ def GridCrossing_MomentsType() -> _Forthon_GridCrossing_MomentsType:
     """Creates a new instance of fortran derived type GridCrossing_MomentsType"""
     ...
 @type_check_only
-class _Forthon_GridCrossing_MomentsType(_ForthonObject):
+class _Forthon_GridCrossing_MomentsType(ForthonObject):
     """
     Forthon derived type of instances made by the `GridCrossing_MomentsType()` constructor.
     This class is for type checking only.
@@ -1388,7 +1388,7 @@ def ParticleGroup() -> _Forthon_ParticleGroup:
     """Creates a new instance of fortran derived type ParticleGroup"""
     ...
 @type_check_only
-class _Forthon_ParticleGroup(_ForthonObject):
+class _Forthon_ParticleGroup(ForthonObject):
     """
     Forthon derived type of instances made by the `ParticleGroup()` constructor.
     This class is for type checking only.
@@ -1628,7 +1628,7 @@ def Decomposition() -> _Forthon_Decomposition:
     """Creates a new instance of fortran derived type Decomposition"""
     ...
 @type_check_only
-class _Forthon_Decomposition(_ForthonObject):
+class _Forthon_Decomposition(ForthonObject):
     """
     Forthon derived type of instances made by the `Decomposition()` constructor.
     This class is for type checking only.
@@ -1765,7 +1765,7 @@ class _Forthon_Decomposition(_ForthonObject):
         ...
 
 @type_check_only
-class _Forthon_top(_ForthonObject):
+class _Forthon_top(ForthonObject):
     """
     Forthon type of the singleton object `top`.
     This class is for type checking only.

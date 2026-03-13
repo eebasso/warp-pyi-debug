@@ -23,7 +23,7 @@ from numpy._typing import (
     _ArrayLikeStr_co,
     _ArrayLikeBytes_co,
 )
-from ._forthon_typeshed import _ForthonObject
+from ._forthon_typing import ForthonObject
 
 frz: _Forthon_frz
 """RZ fieldsolver package and test driver."""
@@ -444,7 +444,7 @@ def CONDtype() -> _Forthon_CONDtype:
     """Creates a new instance of fortran derived type CONDtype"""
     ...
 @type_check_only
-class _Forthon_CONDtype(_ForthonObject):
+class _Forthon_CONDtype(ForthonObject):
     """
     Forthon derived type of instances made by the `CONDtype()` constructor.
     This class is for type checking only.
@@ -644,7 +644,7 @@ def BNDtype() -> _Forthon_BNDtype:
     """Creates a new instance of fortran derived type BNDtype"""
     ...
 @type_check_only
-class _Forthon_BNDtype(_ForthonObject):
+class _Forthon_BNDtype(ForthonObject):
     """
     Forthon derived type of instances made by the `BNDtype()` constructor.
     This class is for type checking only.
@@ -684,7 +684,7 @@ def OVERLAPtype() -> _Forthon_OVERLAPtype:
     """Creates a new instance of fortran derived type OVERLAPtype"""
     ...
 @type_check_only
-class _Forthon_OVERLAPtype(_ForthonObject):
+class _Forthon_OVERLAPtype(ForthonObject):
     """
     Forthon derived type of instances made by the `OVERLAPtype()` constructor.
     This class is for type checking only.
@@ -710,7 +710,7 @@ def GRIDtype() -> _Forthon_GRIDtype:
     """Creates a new instance of fortran derived type GRIDtype"""
     ...
 @type_check_only
-class _Forthon_GRIDtype(_ForthonObject):
+class _Forthon_GRIDtype(ForthonObject):
     """
     Forthon derived type of instances made by the `GRIDtype()` constructor.
     This class is for type checking only.
@@ -827,7 +827,7 @@ def GRDPTRtype() -> _Forthon_GRDPTRtype:
     """Creates a new instance of fortran derived type GRDPTRtype"""
     ...
 @type_check_only
-class _Forthon_GRDPTRtype(_ForthonObject):
+class _Forthon_GRDPTRtype(ForthonObject):
     """
     Forthon derived type of instances made by the `GRDPTRtype()` constructor.
     This class is for type checking only.
@@ -835,7 +835,7 @@ class _Forthon_GRDPTRtype(_ForthonObject):
     grid: _Forthon_GRIDtype
 
 @type_check_only
-class _Forthon_frz(_ForthonObject):
+class _Forthon_frz(ForthonObject):
     """
     Forthon type of the singleton object `frz`.
     This class is for type checking only.

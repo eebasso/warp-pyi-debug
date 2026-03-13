@@ -23,7 +23,7 @@ from numpy._typing import (
     _ArrayLikeStr_co,
     _ArrayLikeBytes_co,
 )
-from ._forthon_typeshed import _ForthonObject
+from ._forthon_typing import ForthonObject
 
 wxy: _Forthon_wxy
 """PIC package of XY particle code."""
@@ -145,7 +145,7 @@ def fetchexy(*args):
 class wxyerror(Exception): ...
 
 @type_check_only
-class _Forthon_wxy(_ForthonObject):
+class _Forthon_wxy(ForthonObject):
     """
     Forthon type of the singleton object `wxy`.
     This class is for type checking only.

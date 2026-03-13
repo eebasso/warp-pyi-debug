@@ -21,7 +21,7 @@ from numpy._typing import (
     _ArrayLikeStr_co,
     _ArrayLikeBytes_co,
 )
-from ._forthon_typeshed import _ForthonObject
+from ._forthon_typing import ForthonObject
 
 cho: _Forthon_cho
 """Chombo/AMR fieldsolver interface."""
@@ -99,7 +99,7 @@ def nodalcoefficients(*args):
 class choerror(Exception): ...
 
 @type_check_only
-class _Forthon_cho(_ForthonObject):
+class _Forthon_cho(ForthonObject):
     """
     Forthon type of the singleton object `cho`.
     This class is for type checking only.

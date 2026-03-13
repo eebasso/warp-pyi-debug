@@ -27,7 +27,7 @@ from numpy._typing import (
     _ArrayLikeStr_co,
     _ArrayLikeBytes_co,
 )
-from ._forthon_typeshed import _ForthonObject
+from ._forthon_typing import ForthonObject
 
 env: _Forthon_env
 """
@@ -128,7 +128,7 @@ def matvecprod(*args):
 class enverror(Exception): ...
 
 @type_check_only
-class _Forthon_env(_ForthonObject):
+class _Forthon_env(ForthonObject):
     """
     Forthon type of the singleton object `env`.
     This class is for type checking only.

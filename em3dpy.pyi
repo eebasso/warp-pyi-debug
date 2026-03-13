@@ -23,7 +23,7 @@ from numpy._typing import (
     _ArrayLikeStr_co,
     _ArrayLikeBytes_co,
 )
-from ._forthon_typeshed import _ForthonObject
+from ._forthon_typing import ForthonObject
 
 em3d: _Forthon_em3d
 """3D EM solver."""
@@ -671,7 +671,7 @@ def EM3D_SPLITYEEFIELDtype() -> _Forthon_EM3D_SPLITYEEFIELDtype:
     """Creates a new instance of fortran derived type EM3D_SPLITYEEFIELDtype"""
     ...
 @type_check_only
-class _Forthon_EM3D_SPLITYEEFIELDtype(_ForthonObject):
+class _Forthon_EM3D_SPLITYEEFIELDtype(ForthonObject):
     """
     Forthon derived type of instances made by the `EM3D_SPLITYEEFIELDtype()` constructor.
     This class is for type checking only.
@@ -1045,7 +1045,7 @@ def EM3D_YEEFIELDtype() -> _Forthon_EM3D_YEEFIELDtype:
     """Creates a new instance of fortran derived type EM3D_YEEFIELDtype"""
     ...
 @type_check_only
-class _Forthon_EM3D_YEEFIELDtype(_ForthonObject):
+class _Forthon_EM3D_YEEFIELDtype(ForthonObject):
     """
     Forthon derived type of instances made by the `EM3D_YEEFIELDtype()` constructor.
     This class is for type checking only.
@@ -1577,7 +1577,7 @@ def EM3D_FIELDtype() -> _Forthon_EM3D_FIELDtype:
     """Creates a new instance of fortran derived type EM3D_FIELDtype"""
     ...
 @type_check_only
-class _Forthon_EM3D_FIELDtype(_ForthonObject):
+class _Forthon_EM3D_FIELDtype(ForthonObject):
     """
     Forthon derived type of instances made by the `EM3D_FIELDtype()` constructor.
     This class is for type checking only.
@@ -1597,7 +1597,7 @@ def EM3D_BLOCKtype() -> _Forthon_EM3D_BLOCKtype:
     """Creates a new instance of fortran derived type EM3D_BLOCKtype"""
     ...
 @type_check_only
-class _Forthon_EM3D_BLOCKtype(_ForthonObject):
+class _Forthon_EM3D_BLOCKtype(ForthonObject):
     """
     Forthon derived type of instances made by the `EM3D_BLOCKtype()` constructor.
     This class is for type checking only.
@@ -1658,7 +1658,7 @@ class _Forthon_EM3D_BLOCKtype(_ForthonObject):
     cornerxryrzr: _Forthon_EM3D_FIELDtype
 
 @type_check_only
-class _Forthon_em3d(_ForthonObject):
+class _Forthon_em3d(ForthonObject):
     """
     Forthon type of the singleton object `em3d`.
     This class is for type checking only.

@@ -21,7 +21,7 @@ from numpy._typing import (
     _ArrayLikeStr_co,
     _ArrayLikeBytes_co,
 )
-from ._forthon_typeshed import _ForthonObject
+from ._forthon_typing import ForthonObject
 
 f3d: _Forthon_f3d
 """3D fieldsolver package and test driver."""
@@ -1547,7 +1547,7 @@ def ConductorInteriorType() -> _Forthon_ConductorInteriorType:
     """Creates a new instance of fortran derived type ConductorInteriorType"""
     ...
 @type_check_only
-class _Forthon_ConductorInteriorType(_ForthonObject):
+class _Forthon_ConductorInteriorType(ForthonObject):
     """
     Forthon derived type of instances made by the `ConductorInteriorType()` constructor.
     This class is for type checking only.
@@ -1591,7 +1591,7 @@ def ConductorSubGridType() -> _Forthon_ConductorSubGridType:
     """Creates a new instance of fortran derived type ConductorSubGridType"""
     ...
 @type_check_only
-class _Forthon_ConductorSubGridType(_ForthonObject):
+class _Forthon_ConductorSubGridType(ForthonObject):
     """
     Forthon derived type of instances made by the `ConductorSubGridType()` constructor.
     This class is for type checking only.
@@ -1662,7 +1662,7 @@ def MGCoefficients() -> _Forthon_MGCoefficients:
     """Creates a new instance of fortran derived type MGCoefficients"""
     ...
 @type_check_only
-class _Forthon_MGCoefficients(_ForthonObject):
+class _Forthon_MGCoefficients(ForthonObject):
     """
     Forthon derived type of instances made by the `MGCoefficients()` constructor.
     This class is for type checking only.
@@ -1681,7 +1681,7 @@ def ConductorType() -> _Forthon_ConductorType:
     """Creates a new instance of fortran derived type ConductorType"""
     ...
 @type_check_only
-class _Forthon_ConductorType(_ForthonObject):
+class _Forthon_ConductorType(ForthonObject):
     """
     Forthon derived type of instances made by the `ConductorType()` constructor.
     This class is for type checking only.
@@ -1784,7 +1784,7 @@ def BFieldGridType() -> _Forthon_BFieldGridType:
     """Creates a new instance of fortran derived type BFieldGridType"""
     ...
 @type_check_only
-class _Forthon_BFieldGridType(_ForthonObject):
+class _Forthon_BFieldGridType(ForthonObject):
     """
     Forthon derived type of instances made by the `BFieldGridType()` constructor.
     This class is for type checking only.
@@ -2062,7 +2062,7 @@ def ConductorInterceptType() -> _Forthon_ConductorInterceptType:
     """Creates a new instance of fortran derived type ConductorInterceptType"""
     ...
 @type_check_only
-class _Forthon_ConductorInterceptType(_ForthonObject):
+class _Forthon_ConductorInterceptType(ForthonObject):
     """
     Forthon derived type of instances made by the `ConductorInterceptType()` constructor.
     This class is for type checking only.
@@ -2121,7 +2121,7 @@ class _Forthon_ConductorInterceptType(_ForthonObject):
     def zcondids(self, value: _ArrayLikeInt_co) -> None: ... # type: ignore
 
 @type_check_only
-class _Forthon_f3d(_ForthonObject):
+class _Forthon_f3d(ForthonObject):
     """
     Forthon type of the singleton object `f3d`.
     This class is for type checking only.

@@ -21,7 +21,7 @@ from numpy._typing import (
     _ArrayLikeStr_co,
     _ArrayLikeBytes_co,
 )
-from ._forthon_typeshed import _ForthonObject
+from ._forthon_typing import ForthonObject
 
 cir: _Forthon_cir
 """CIRCE envelope/fluid model."""
@@ -204,7 +204,7 @@ def setacc(*args):
 class cirerror(Exception): ...
 
 @type_check_only
-class _Forthon_cir(_ForthonObject):
+class _Forthon_cir(ForthonObject):
     """
     Forthon type of the singleton object `cir`.
     This class is for type checking only.

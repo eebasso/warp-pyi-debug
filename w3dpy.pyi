@@ -23,7 +23,7 @@ from numpy._typing import (
     _ArrayLikeStr_co,
     _ArrayLikeBytes_co,
 )
-from ._forthon_typeshed import _ForthonObject
+from ._forthon_typing import ForthonObject
 from .toppy import _Forthon_ParticleGroup
 
 w3d: _Forthon_w3d
@@ -968,7 +968,7 @@ def Grid3dtype() -> _Forthon_Grid3dtype:
     """Creates a new instance of fortran derived type Grid3dtype"""
     ...
 @type_check_only
-class _Forthon_Grid3dtype(_ForthonObject):
+class _Forthon_Grid3dtype(ForthonObject):
     """
     Forthon derived type of instances made by the `Grid3dtype()` constructor.
     This class is for type checking only.
@@ -1000,7 +1000,7 @@ def Grid2dtype() -> _Forthon_Grid2dtype:
     """Creates a new instance of fortran derived type Grid2dtype"""
     ...
 @type_check_only
-class _Forthon_Grid2dtype(_ForthonObject):
+class _Forthon_Grid2dtype(ForthonObject):
     """
     Forthon derived type of instances made by the `Grid2dtype()` constructor.
     This class is for type checking only.
@@ -1023,7 +1023,7 @@ class _Forthon_Grid2dtype(_ForthonObject):
     def grid(self, value: _ArrayLikeFloat_co) -> None: ... # type: ignore
 
 @type_check_only
-class _Forthon_w3d(_ForthonObject):
+class _Forthon_w3d(ForthonObject):
     """
     Forthon type of the singleton object `w3d`.
     This class is for type checking only.

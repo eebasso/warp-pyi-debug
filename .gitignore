@@ -3,3 +3,4 @@
 
 # Ignore files tracked in Warp repo
 _forthon_typeshed.pyi
+_forthon_typing.py
