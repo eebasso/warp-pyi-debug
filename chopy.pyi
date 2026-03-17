@@ -12,14 +12,14 @@ adaptive mesh refinement package (coupled with CHOMBO package)
 Jean-Luc Vay, LBNL, (510)486-4934
 """
 from typing import Any, type_check_only
-from numpy import bytes_, int64, float64, complex128
+from numpy import bytes_, complex128, float64, int64
 from numpy.typing import NDArray
 from numpy._typing import (
-    _ArrayLikeInt_co,
-    _ArrayLikeFloat_co,
-    _ArrayLikeComplex_co,
-    _ArrayLikeStr_co,
     _ArrayLikeBytes_co,
+    _ArrayLikeComplex_co,
+    _ArrayLikeFloat_co,
+    _ArrayLikeInt_co,
+    _ArrayLikeStr_co,
 )
 from ._forthon_typing import ForthonObject
 
