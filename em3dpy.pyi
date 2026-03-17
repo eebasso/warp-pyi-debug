@@ -17,11 +17,9 @@ from typing import Any, type_check_only
 from numpy import bytes_, complex128, float64, int64
 from numpy.typing import NDArray
 from numpy._typing import (
-    _ArrayLikeBytes_co,
     _ArrayLikeComplex_co,
     _ArrayLikeFloat_co,
     _ArrayLikeInt_co,
-    _ArrayLikeStr_co,
 )
 from ._forthon_typing import ForthonObject
 

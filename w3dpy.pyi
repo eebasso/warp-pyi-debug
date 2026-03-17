@@ -17,11 +17,9 @@ from typing import Any, type_check_only
 from numpy import bytes_, complex128, float64, int64
 from numpy.typing import NDArray
 from numpy._typing import (
-    _ArrayLikeBytes_co,
     _ArrayLikeComplex_co,
     _ArrayLikeFloat_co,
     _ArrayLikeInt_co,
-    _ArrayLikeStr_co,
 )
 from ._forthon_typing import ForthonObject
 from .toppy import _Forthon_ParticleGroup
@@ -1971,7 +1969,7 @@ class _Forthon_w3d(ForthonObject):
     @property
     def pipeshpe(self) -> NDArray[bytes_]: ...
     @pipeshpe.setter
-    def pipeshpe(self, value: _ArrayLikeBytes_co | _ArrayLikeStr_co) -> None: # type: ignore
+    def pipeshpe(self, value: NDArray[bytes_] | bytes | str) -> None: # type: ignore
         """
         Shape of pipe for Kz capacity matrix (default circle; 'quad' hyperbola)
         Shape of pipe for 3D capacity matrix (default circle; 'hyp' hyperbola)
@@ -1980,7 +1978,7 @@ class _Forthon_w3d(ForthonObject):
     @property
     def distrbtn(self) -> NDArray[bytes_]: ...
     @distrbtn.setter
-    def distrbtn(self, value: _ArrayLikeBytes_co | _ArrayLikeStr_co) -> None: # type: ignore
+    def distrbtn(self, value: NDArray[bytes_] | bytes | str) -> None: # type: ignore
         """
         transvese particle distribution:
         'none' = no distribution (user must define in interpreter)
@@ -2004,7 +2002,7 @@ class _Forthon_w3d(ForthonObject):
     @property
     def distr_l(self) -> NDArray[bytes_]: ...
     @distr_l.setter
-    def distr_l(self, value: _ArrayLikeBytes_co | _ArrayLikeStr_co) -> None: # type: ignore
+    def distr_l(self, value: NDArray[bytes_] | bytes | str) -> None: # type: ignore
         """
         longitudinal velocity distribution for cigar load: either 'neuffer'
         for hard edged distribution (Vlasov equilibrium), or 'gaussian' for
@@ -2014,7 +2012,7 @@ class _Forthon_w3d(ForthonObject):
     @property
     def distr_t(self) -> NDArray[bytes_]: ...
     @distr_t.setter
-    def distr_t(self, value: _ArrayLikeBytes_co | _ArrayLikeStr_co) -> None: # type: ignore
+    def distr_t(self, value: NDArray[bytes_] | bytes | str) -> None: # type: ignore
         """
         transverse velocity distribution: either 'uniform'
         for uniform distribution, or 'gaussian' for gaussian distribution.
@@ -2023,25 +2021,25 @@ class _Forthon_w3d(ForthonObject):
     @property
     def xrandom(self) -> NDArray[bytes_]: ...
     @xrandom.setter
-    def xrandom(self, value: _ArrayLikeBytes_co | _ArrayLikeStr_co) -> None: # type: ignore
+    def xrandom(self, value: NDArray[bytes_] | bytes | str) -> None: # type: ignore
         """random numbers used for x,y, and z. 'pseudo','fibonacc','digitrev','grid'"""
         ...
     @property
     def vtrandom(self) -> NDArray[bytes_]: ...
     @vtrandom.setter
-    def vtrandom(self, value: _ArrayLikeBytes_co | _ArrayLikeStr_co) -> None: # type: ignore
+    def vtrandom(self, value: NDArray[bytes_] | bytes | str) -> None: # type: ignore
         """random numbers used for vx and vy. 'pseudo' or 'digitrev'"""
         ...
     @property
     def vzrandom(self) -> NDArray[bytes_]: ...
     @vzrandom.setter
-    def vzrandom(self, value: _ArrayLikeBytes_co | _ArrayLikeStr_co) -> None: # type: ignore
+    def vzrandom(self, value: NDArray[bytes_] | bytes | str) -> None: # type: ignore
         """random numbers used for vz. 'pseudo' or 'digitrev'"""
         ...
     @property
     def ldprfile(self) -> NDArray[bytes_]: ...
     @ldprfile.setter
-    def ldprfile(self, value: _ArrayLikeBytes_co | _ArrayLikeStr_co) -> None: # type: ignore
+    def ldprfile(self, value: NDArray[bytes_] | bytes | str) -> None: # type: ignore
         """load profile 'polar', 'streamls' or 'stripes'"""
         ...
     @property

@@ -19,11 +19,9 @@ from typing import Any, type_check_only
 from numpy import bytes_, complex128, float64, int64
 from numpy.typing import NDArray
 from numpy._typing import (
-    _ArrayLikeBytes_co,
     _ArrayLikeComplex_co,
     _ArrayLikeFloat_co,
     _ArrayLikeInt_co,
-    _ArrayLikeStr_co,
 )
 from ._forthon_typing import ForthonObject
 
@@ -3722,85 +3720,85 @@ class _Forthon_top(ForthonObject):
     @property
     def codeid(self) -> NDArray[bytes_]: ...
     @codeid.setter
-    def codeid(self, value: _ArrayLikeBytes_co | _ArrayLikeStr_co) -> None: # type: ignore
+    def codeid(self, value: NDArray[bytes_] | bytes | str) -> None: # type: ignore
         """Name of code, and major version"""
         ...
     @property
     def frameti(self) -> NDArray[bytes_]: ...
     @frameti.setter
-    def frameti(self, value: _ArrayLikeBytes_co | _ArrayLikeStr_co) -> None: # type: ignore
+    def frameti(self, value: NDArray[bytes_] | bytes | str) -> None: # type: ignore
         """ascii 'Stepnnnnn' for frame index"""
         ...
     @property
     def framett(self) -> NDArray[bytes_]: ...
     @framett.setter
-    def framett(self, value: _ArrayLikeBytes_co | _ArrayLikeStr_co) -> None: # type: ignore
+    def framett(self, value: NDArray[bytes_] | bytes | str) -> None: # type: ignore
         """ascii top title for frame index"""
         ...
     @property
     def frametr(self) -> NDArray[bytes_]: ...
     @frametr.setter
-    def frametr(self, value: _ArrayLikeBytes_co | _ArrayLikeStr_co) -> None: # type: ignore
+    def frametr(self, value: NDArray[bytes_] | bytes | str) -> None: # type: ignore
         """ascii right title for frame index"""
         ...
     @property
     def frametb(self) -> NDArray[bytes_]: ...
     @frametb.setter
-    def frametb(self, value: _ArrayLikeBytes_co | _ArrayLikeStr_co) -> None: # type: ignore
+    def frametb(self, value: NDArray[bytes_] | bytes | str) -> None: # type: ignore
         """ascii bottom title for frame index"""
         ...
     @property
     def frametl(self) -> NDArray[bytes_]: ...
     @frametl.setter
-    def frametl(self, value: _ArrayLikeBytes_co | _ArrayLikeStr_co) -> None: # type: ignore
+    def frametl(self, value: NDArray[bytes_] | bytes | str) -> None: # type: ignore
         """ascii left title for frame index"""
         ...
     @property
     def pline3(self) -> NDArray[bytes_]: ...
     @pline3.setter
-    def pline3(self, value: _ArrayLikeBytes_co | _ArrayLikeStr_co) -> None: # type: ignore
+    def pline3(self, value: NDArray[bytes_] | bytes | str) -> None: # type: ignore
         """3 above bottom (big, loaded by W6 w/ IT etc.)"""
         ...
     @property
     def pline2(self) -> NDArray[bytes_]: ...
     @pline2.setter
-    def pline2(self, value: _ArrayLikeBytes_co | _ArrayLikeStr_co) -> None: # type: ignore
+    def pline2(self, value: NDArray[bytes_] | bytes | str) -> None: # type: ignore
         """2 above bottom (usually main label)"""
         ...
     @property
     def pline1(self) -> NDArray[bytes_]: ...
     @pline1.setter
-    def pline1(self, value: _ArrayLikeBytes_co | _ArrayLikeStr_co) -> None: # type: ignore
+    def pline1(self, value: NDArray[bytes_] | bytes | str) -> None: # type: ignore
         """1 above bottom (usually aux. label)"""
         ...
     @property
     def runid(self) -> NDArray[bytes_]: ...
     @runid.setter
-    def runid(self, value: _ArrayLikeBytes_co | _ArrayLikeStr_co) -> None: # type: ignore
+    def runid(self, value: NDArray[bytes_] | bytes | str) -> None: # type: ignore
         """Four-character run name"""
         ...
     @property
     def rundate(self) -> NDArray[bytes_]: ...
     @rundate.setter
-    def rundate(self, value: _ArrayLikeBytes_co | _ArrayLikeStr_co) -> None: # type: ignore
+    def rundate(self, value: NDArray[bytes_] | bytes | str) -> None: # type: ignore
         """Run date"""
         ...
     @property
     def runtime(self) -> NDArray[bytes_]: ...
     @runtime.setter
-    def runtime(self, value: _ArrayLikeBytes_co | _ArrayLikeStr_co) -> None: # type: ignore
+    def runtime(self, value: NDArray[bytes_] | bytes | str) -> None: # type: ignore
         """Run time"""
         ...
     @property
     def runmaker(self) -> NDArray[bytes_]: ...
     @runmaker.setter
-    def runmaker(self, value: _ArrayLikeBytes_co | _ArrayLikeStr_co) -> None: # type: ignore
+    def runmaker(self, value: NDArray[bytes_] | bytes | str) -> None: # type: ignore
         """Name of person running code / special notes"""
         ...
     @property
     def dipotype(self) -> NDArray[bytes_]: ...
     @dipotype.setter
-    def dipotype(self, value: _ArrayLikeBytes_co | _ArrayLikeStr_co) -> None: # type: ignore
+    def dipotype(self, value: NDArray[bytes_] | bytes | str) -> None: # type: ignore
         """Use 'box' to autoset to box dipoles"""
         ...
     @property
@@ -7478,7 +7476,7 @@ class _Forthon_top(ForthonObject):
     @property
     def depos(self) -> NDArray[bytes_]: ...
     @depos.setter
-    def depos(self, value: _ArrayLikeBytes_co | _ArrayLikeStr_co) -> None: # type: ignore
+    def depos(self, value: NDArray[bytes_] | bytes | str) -> None: # type: ignore
         """
         Specifies charge deposition algorithm, 'scalar', 'vector', 'vector1',
         'direct', 'direct1', 'dspline2'.
@@ -7487,7 +7485,7 @@ class _Forthon_top(ForthonObject):
     @property
     def gamadv(self) -> NDArray[bytes_]: ...
     @gamadv.setter
-    def gamadv(self, value: _ArrayLikeBytes_co | _ArrayLikeStr_co) -> None: # type: ignore
+    def gamadv(self, value: NDArray[bytes_] | bytes | str) -> None: # type: ignore
         """Specifies type of gamma advance, 'stndrd', 'fast 1', or 'fast 2'"""
         ...
     @property
@@ -7502,7 +7500,7 @@ class _Forthon_top(ForthonObject):
     @property
     def nrestart(self) -> NDArray[bytes_]: ...
     @nrestart.setter
-    def nrestart(self, value: _ArrayLikeBytes_co | _ArrayLikeStr_co) -> None: # type: ignore
+    def nrestart(self, value: NDArray[bytes_] | bytes | str) -> None: # type: ignore
         """Name of run from which this one is restarting"""
         ...
     @property

@@ -17,11 +17,9 @@ from typing import Any, type_check_only
 from numpy import bytes_, complex128, float64, int64
 from numpy.typing import NDArray
 from numpy._typing import (
-    _ArrayLikeBytes_co,
     _ArrayLikeComplex_co,
     _ArrayLikeFloat_co,
     _ArrayLikeInt_co,
-    _ArrayLikeStr_co,
 )
 from ._forthon_typing import ForthonObject
 
@@ -1175,7 +1173,7 @@ class _Forthon_frz(ForthonObject):
     @property
     def o_line(self) -> NDArray[bytes_]: ...
     @o_line.setter
-    def o_line(self, value: _ArrayLikeBytes_co | _ArrayLikeStr_co) -> None: # type: ignore
+    def o_line(self, value: NDArray[bytes_] | bytes | str) -> None: # type: ignore
         """line for output"""
         ...
     @property
