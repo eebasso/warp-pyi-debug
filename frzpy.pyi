@@ -13,7 +13,8 @@ Alex Friedman, LLNL, (510)422-0827
 
 Debbie Callahan, LLNL, (510)423-5926
 """
-from typing import Any, type_check_only
+from typing import Any, type_check_only, Sequence, TypeAlias, TypeVar, Union
+import numpy as np
 from numpy import bytes_, complex128, float64, int64
 from numpy.typing import NDArray
 from numpy._typing import (
@@ -22,6 +23,8 @@ from numpy._typing import (
     _ArrayLikeInt_co,
 )
 from ._forthon_typing import ForthonObject
+
+_ArrayBytes_co: TypeAlias = NDArray[bytes_] | bytes | str
 
 frz: _Forthon_frz
 """RZ fieldsolver package and test driver."""
@@ -1173,7 +1176,7 @@ class _Forthon_frz(ForthonObject):
     @property
     def o_line(self) -> NDArray[bytes_]: ...
     @o_line.setter
-    def o_line(self, value: NDArray[bytes_] | bytes | str) -> None: # type: ignore
+    def o_line(self, value: _ArrayBytes_co) -> None: # type: ignore
         """line for output"""
         ...
     @property

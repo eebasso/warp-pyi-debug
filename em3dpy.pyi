@@ -13,7 +13,8 @@ David P. Grote, LLNL, (510)423-7194
 
 Alex Friedman,  LLNL, (510)422-0827
 """
-from typing import Any, type_check_only
+from typing import Any, type_check_only, Sequence, TypeAlias, TypeVar, Union
+import numpy as np
 from numpy import bytes_, complex128, float64, int64
 from numpy.typing import NDArray
 from numpy._typing import (
@@ -22,6 +23,8 @@ from numpy._typing import (
     _ArrayLikeInt_co,
 )
 from ._forthon_typing import ForthonObject
+
+_ArrayBytes_co: TypeAlias = NDArray[bytes_] | bytes | str
 
 em3d: _Forthon_em3d
 """3D EM solver."""

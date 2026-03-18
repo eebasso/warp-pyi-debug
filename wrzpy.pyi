@@ -15,7 +15,8 @@ David P. Grote, LLNL, (510)423-7194
 
 Debbie Callahan, LLNL, (510)423-5926
 """
-from typing import Any, type_check_only
+from typing import Any, type_check_only, Sequence, TypeAlias, TypeVar, Union
+import numpy as np
 from numpy import bytes_, complex128, float64, int64
 from numpy.typing import NDArray
 from numpy._typing import (
@@ -24,6 +25,8 @@ from numpy._typing import (
     _ArrayLikeInt_co,
 )
 from ._forthon_typing import ForthonObject
+
+_ArrayBytes_co: TypeAlias = NDArray[bytes_] | bytes | str
 
 wrz: _Forthon_wrz
 """PIC package of RZ particle code."""
@@ -282,19 +285,19 @@ class _Forthon_wrz(ForthonObject):
     @property
     def frcetype(self) -> NDArray[bytes_]: ...
     @frcetype.setter
-    def frcetype(self, value: NDArray[bytes_] | bytes | str) -> None: # type: ignore
+    def frcetype(self, value: _ArrayBytes_co) -> None: # type: ignore
         """Method used to calculate external radial force--regress or analytic"""
         ...
     @property
     def distrbtn(self) -> NDArray[bytes_]: ...
     @distrbtn.setter
-    def distrbtn(self, value: NDArray[bytes_] | bytes | str) -> None: # type: ignore
+    def distrbtn(self, value: _ArrayBytes_co) -> None: # type: ignore
         """particle distribution, either 'semigaus' or 'K-V'"""
         ...
     @property
     def distr_l(self) -> NDArray[bytes_]: ...
     @distr_l.setter
-    def distr_l(self, value: NDArray[bytes_] | bytes | str) -> None: # type: ignore
+    def distr_l(self, value: _ArrayBytes_co) -> None: # type: ignore
         """
         longitudinal velocity distribution for cigar load: either 'neuffer'
         for hard edged distribution (Vlasov equilibrium), or 'gaussian' for
@@ -304,25 +307,25 @@ class _Forthon_wrz(ForthonObject):
     @property
     def xrandom(self) -> NDArray[bytes_]: ...
     @xrandom.setter
-    def xrandom(self, value: NDArray[bytes_] | bytes | str) -> None: # type: ignore
+    def xrandom(self, value: _ArrayBytes_co) -> None: # type: ignore
         """random numbers used for x,y, and z. 'pseudo','fibonacc','digitrev','grid'"""
         ...
     @property
     def vtrandom(self) -> NDArray[bytes_]: ...
     @vtrandom.setter
-    def vtrandom(self, value: NDArray[bytes_] | bytes | str) -> None: # type: ignore
+    def vtrandom(self, value: _ArrayBytes_co) -> None: # type: ignore
         """random numbers used for vx and vy. 'pseudo' or 'digitrev'"""
         ...
     @property
     def vzrandom(self) -> NDArray[bytes_]: ...
     @vzrandom.setter
-    def vzrandom(self, value: NDArray[bytes_] | bytes | str) -> None: # type: ignore
+    def vzrandom(self, value: _ArrayBytes_co) -> None: # type: ignore
         """random numbers used for vz. 'pseudo' or 'digitrev'"""
         ...
     @property
     def ldprfile(self) -> NDArray[bytes_]: ...
     @ldprfile.setter
-    def ldprfile(self, value: NDArray[bytes_] | bytes | str) -> None: # type: ignore
+    def ldprfile(self, value: _ArrayBytes_co) -> None: # type: ignore
         """load profile 'streamls' or 'stripes'"""
         ...
     @property
@@ -360,7 +363,7 @@ class _Forthon_wrz(ForthonObject):
     @property
     def ibc(self) -> NDArray[bytes_]: ...
     @ibc.setter
-    def ibc(self, value: NDArray[bytes_] | bytes | str) -> None: # type: ignore
+    def ibc(self, value: _ArrayBytes_co) -> None: # type: ignore
         """
         Boundary condition for fieldsolve
         ereq0--E_r=0 for r > rmmax

@@ -9,7 +9,8 @@ This is the parameter and variable database for HERMES.
 
 Michiel de Hoon,    LBNL, (510) 486-5157  mdehoon@lbl.gov
 """
-from typing import Any, type_check_only
+from typing import Any, type_check_only, Sequence, TypeAlias, TypeVar, Union
+import numpy as np
 from numpy import bytes_, complex128, float64, int64
 from numpy.typing import NDArray
 from numpy._typing import (
@@ -18,6 +19,8 @@ from numpy._typing import (
     _ArrayLikeInt_co,
 )
 from ._forthon_typing import ForthonObject
+
+_ArrayBytes_co: TypeAlias = NDArray[bytes_] | bytes | str
 
 her: _Forthon_her
 """HERMES envelope/fluid model."""

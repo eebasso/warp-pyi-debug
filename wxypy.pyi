@@ -13,7 +13,8 @@ Alex Friedman, LLNL, (510)422-0827
 
 David P. Grote, LLNL, (510)423-7194
 """
-from typing import Any, type_check_only
+from typing import Any, type_check_only, Sequence, TypeAlias, TypeVar, Union
+import numpy as np
 from numpy import bytes_, complex128, float64, int64
 from numpy.typing import NDArray
 from numpy._typing import (
@@ -22,6 +23,8 @@ from numpy._typing import (
     _ArrayLikeInt_co,
 )
 from ._forthon_typing import ForthonObject
+
+_ArrayBytes_co: TypeAlias = NDArray[bytes_] | bytes | str
 
 wxy: _Forthon_wxy
 """PIC package of XY particle code."""
