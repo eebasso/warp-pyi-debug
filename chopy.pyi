@@ -22,8 +22,6 @@ from ._forthon_typing import (
     _ArrayLikeInt_co,
 )
 
-_ArrayBytes_co: TypeAlias = NDArray[bytes_] | bytes | str
-
 cho: _Forthon_cho
 """Chombo/AMR fieldsolver interface."""
 fcompname: str

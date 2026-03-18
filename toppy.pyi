@@ -26,8 +26,6 @@ from ._forthon_typing import (
     _ArrayLikeInt_co,
 )
 
-_ArrayBytes_co: TypeAlias = NDArray[bytes_] | bytes | str
-
 top: _Forthon_top
 """
 TOP - all variables and code which are needed by more than one package.

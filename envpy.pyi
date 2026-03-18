@@ -28,8 +28,6 @@ from ._forthon_typing import (
     _ArrayLikeInt_co,
 )
 
-_ArrayBytes_co: TypeAlias = NDArray[bytes_] | bytes | str
-
 env: _Forthon_env
 """
 Envelope code.

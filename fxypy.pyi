@@ -22,8 +22,6 @@ from ._forthon_typing import (
     _ArrayLikeInt_co,
 )
 
-_ArrayBytes_co: TypeAlias = NDArray[bytes_] | bytes | str
-
 fxy: _Forthon_fxy
 """XY fieldsolver package and test driver."""
 fcompname: str

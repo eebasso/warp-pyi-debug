@@ -24,8 +24,6 @@ from ._forthon_typing import (
     _ArrayLikeInt_co,
 )
 
-_ArrayBytes_co: TypeAlias = NDArray[bytes_] | bytes | str
-
 wxy: _Forthon_wxy
 """PIC package of XY particle code."""
 fcompname: str

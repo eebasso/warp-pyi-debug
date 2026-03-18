@@ -25,8 +25,6 @@ from ._forthon_typing import (
 )
 from .toppy import _Forthon_ParticleGroup
 
-_ArrayBytes_co: TypeAlias = NDArray[bytes_] | bytes | str
-
 w3d: _Forthon_w3d
 """PIC package of 3D particle code."""
 fcompname: str

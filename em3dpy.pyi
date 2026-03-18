@@ -24,8 +24,6 @@ from ._forthon_typing import (
     _ArrayLikeInt_co,
 )
 
-_ArrayBytes_co: TypeAlias = NDArray[bytes_] | bytes | str
-
 em3d: _Forthon_em3d
 """3D EM solver."""
 fcompname: str

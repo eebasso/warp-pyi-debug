@@ -20,8 +20,6 @@ from ._forthon_typing import (
     _ArrayLikeInt_co,
 )
 
-_ArrayBytes_co: TypeAlias = NDArray[bytes_] | bytes | str
-
 her: _Forthon_her
 """HERMES envelope/fluid model."""
 fcompname: str
