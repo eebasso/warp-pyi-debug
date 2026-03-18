@@ -13,16 +13,16 @@ David P. Grote, LLNL, (510)423-7194
 
 Alex Friedman,  LLNL, (510)422-0827
 """
-from typing import Any, type_check_only, Sequence, TypeAlias, TypeVar, Union
-import numpy as np
+from typing import Any, type_check_only, TypeAlias
 from numpy import bytes_, complex128, float64, int64
 from numpy.typing import NDArray
-from numpy._typing import (
+from ._forthon_typing import (
+    ForthonObject,
+    _ArrayBytes_co,
     _ArrayLikeComplex_co,
     _ArrayLikeFloat_co,
     _ArrayLikeInt_co,
 )
-from ._forthon_typing import ForthonObject
 
 _ArrayBytes_co: TypeAlias = NDArray[bytes_] | bytes | str
 
